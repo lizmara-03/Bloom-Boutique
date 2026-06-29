@@ -1,0 +1,828 @@
+body{
+	background-color:#f7ebf5;
+	margin:0;
+	font-family: "Bodoni Moda", serif;
+
+}
+
+/*ENCABEZADO*/
+header{
+	background-color:#f7ebf5;
+	width: 97%;
+	padding: 20px;
+	}
+
+/*TITULO PRINCIPAL*/
+.titulo-header{
+	color:#fc867e;
+	font-size:37px;
+	font-family: "Bodoni Moda", serif;
+	margin-left:120px;
+	margin-bottom:5px;
+}
+
+/*SUBTITULO DEL ENCABEZADO*/
+.subtitulo-header{
+	color:#555;
+	font-family:Arial;	
+	margin-left:120px;
+}
+
+/*MENU DE NAVEGACION*/
+nav{
+	position: absolute;
+	top:80px;
+	right:110px;
+
+}
+
+/*ENLACES DEL MENU*/
+nav a{
+	color:black;
+	font-size:18px;
+	margin-left:60px;
+	text-decoration: none;
+}
+
+/*EFECTO AL PASAR EL MOUSE SOBRE LOS ENLACES*/
+nav a:hover{
+	color:#fc786f;
+	text-decoration: underline;
+	font-size: 20px;
+}
+
+/*LINEAS DIVISORIAS*/
+.linea-horizontal1{
+	width: 100%;
+	height: 0.5px;
+	background-color:#dbdbdb;
+	margin-top: 20px;
+}
+
+.linea-horizontal {
+	width: 100%;
+	height: 1px;
+	background-color:#fc867e;
+}
+
+.linea-horizontal2 {
+	width: 100%;
+	margin-top: 150px;
+	margin-bottom: 30px;
+	height: 0.5px;
+	background-color:#dbdbdb;
+}
+
+
+/*PAGINA INICIO*/
+
+/*PRIMERA SECCION DE BIENVENIDA*/
+.seccion1{
+	background-color:#f1e7de;
+	margin-top: 0px;
+}
+
+	/*TEXTO "BELLEZA CONSCIENTE"*/
+	.textosc1{
+	color:#fc867e;
+	font-family: "Bodoni Moda", serif;
+	margin-left:120px;
+	margin-top:0;
+	padding-top: 80px;
+	}
+
+	/*FRASE PRINCIPAL*/
+	.frasessc1{
+	font-family: "Bodoni Moda", serif;
+	margin-left:120px;
+	margin-bottom:1px;
+	font-size:45px;
+	}
+
+	/*LINEA DECORATIVA*/
+	.linea-seccion{
+	color: red;
+	padding-left: 120px;
+}
+
+	/*TEXTO DESCRIPTIVO*/
+	.texto2sc1{
+	font-family: 'Montserrat', sans-serif;
+	font-size:18px;
+	margin-top:40px;
+	margin-left:120px;
+	color:black;
+	}
+
+	/*IMAGEN PRINCIPAL*/
+	.p1-central img{
+	width:520px;
+	height:572px;
+	position:absolute;
+	top:186px;
+	margin-left:828px;
+}
+
+/*BOTON PRINCIPAL HACIA SECCION INGREDIENTES*/
+	.boton1{
+	background-color: #fc867e;
+	width: 300px;
+	height: 70px;
+	margin-left:120px;
+	margin-top:20px;
+	margin-bottom:60px;
+	border:2px solid #fc867e;
+	color:white;
+	}
+
+	.boton1:hover{
+	background-color:#ff9f99;
+	width: 310px;
+	height: 80px;
+	margin-left:120px;
+	margin-top:20px;
+	margin-bottom: 60px;
+	border:2px solid #ff948c;
+	}
+
+
+	/*INGREDIENTES*/
+
+	/*SECCION DE INGREDIENTES*/
+	.seccion2-inicio{
+	background-color:#f7ebf5;
+	}
+
+	/*SUBTITULO*/
+	.subtitulo2sc2-inicio{
+	color:#fc867e;
+	margin-top: 50px;
+	font-size:18px;
+	}
+
+	.subtitulo2sc2-inicio h3{
+	font-family: "Bodoni Moda", serif;
+	font-size:45px;
+	}
+	
+	/*CONTENEDOR DE IMAGENES*/
+	.imagenessc2-inicio {
+		display:flex;
+		gap:40px;
+		margin-left: 40px;
+	}
+
+	/*IMAGENES DE INGREDIENTES*/
+	.fotosc2-inicio{
+		width: 200px;
+		height: 200px;
+		border-radius:100px;
+		border:2px solid #f5b5b0;
+		margin-left:15px;
+	}
+
+	.fotosc2-inicio:hover{
+		width: 250px;
+		height: 250px;
+		border-radius:125px;
+		border:2px solid #f7b0ab;
+		transition: 1s;
+		
+	}
+
+	/*TITULOS DE INGREDIENTES*/
+	.textosc2-inicio{
+		font-family: "Bodoni Moda", serif;
+		text-align: center;
+	}
+
+	/*DESCRIPCION DE INGREDIENTES*/
+	.textossc2-inicio{
+		font-family: 'Montserrat', sans-serif;
+		text-align: center;
+		padding-bottom: 50px;
+	}
+
+	/*RUTINA DE CUIDADO*/
+
+	/*SECCION RUTINA*/
+	.seccion3{
+		background-color:#f7ebf5;
+	}
+
+	/*LINEA DE TIEMPO*/
+		.linea{
+		width:80%;
+		margin:auto;
+		position: relative;
+		top:10px;
+		}
+
+		.linea:before{
+		content:"";
+		position:absolute;
+		left:25px;
+		top:195px;
+		width:3px;
+		height:75%;
+		background-color: #ff8c85;
+		}
+
+		.linea p{
+		font-family:"Montserrat",sans-serif;
+		color: #212121;
+		}
+
+		.linea h2{
+		color: #212121;
+		}
+
+/*CADA PASO*/
+
+.item{
+	display: flex;
+	align-items: center;
+	gap:50px;
+	margin-bottom: 80px;
+	position: relative;
+}
+
+/*NUMERO DEL PASO*/
+.numero{
+		width:60px;
+		height:60px;
+		background-color:#ff7b73;
+		color:white;
+		border-radius:50%;
+		display:flex;
+		justify-content: center;
+		align-items: center;
+	}
+
+/*IMAGEN DEL PASO*/	
+.imagen-linea{
+	width: 180px;
+	height: 180px;
+	border: 2px solid #ffc9de;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	border-radius: 50%;
+	overflow: hidden;
+}
+.imagen-linea:hover{
+	width: 200px;
+	height: 200px;		
+	border-radius:50%;
+	border:2px solid pink;
+	transition: 1s;
+	}
+
+.imagen-linea img{
+	width: 100%;
+	height: 100%;
+}
+
+/*CAJA DE TEXTO*/
+.texto-linea{
+	background-color: #ffb4b0;
+	padding:20px;
+	border-radius: 15px;
+	width: 600px;
+	margin-bottom: 10px;
+
+}
+
+/*TITULO Y SUBTITULO*/
+.titulosc3{
+	text-align: center;
+	margin-top: 100px;
+	margin-bottom: 5px;
+}
+.subtitulosc3{
+	margin-bottom: 30px;
+	text-align: center;
+}
+
+/*FORMULARIO*/
+
+/*FORMULARIO DE SUSCRIPCION*/
+.formulario{
+	width: 700px;
+	margin:40px auto;
+	padding: 40px;
+	background-color:#ffa8a1;
+	border: 1px solid pink;
+	text-align: center;
+}
+
+.formulario h2{
+	font-size: 40px;
+	font-family: "Bodoni Moda",serif;
+	margin-bottom: 10px;
+	color: white;
+}
+
+.formulario p{
+	margin-bottom: 30px;
+	color: white;
+	}
+
+.formulario form{
+	text-align: center;
+	color: white;
+}
+
+.formulario label{
+	color: white;
+	display: block;
+	margin-top: 30px;
+	margin-bottom: 8px;
+	margin-right: 450px;
+}
+
+.formulario input,
+.formulario select{
+	width: 82%;
+	padding: 15px;
+	border: 1px solid white;
+	box-sizing: border-box;
+}
+
+/*BOTON DEL FORMULARIO*/
+.boton-formulario{
+	margin: 30px auto;
+	padding: 15px 40px;
+	border: none;
+	background-color:#ff827a;
+	color:white;
+}
+.boton-formulario:hover{
+	background-color: #ff918a;
+	padding: 20px 50px;
+}
+
+/*PAGINA PRODUCTOS*/
+
+/*TITULO*/
+.texto-productos{
+font-size: 40px;
+}
+
+/*DESCRIPCION*/
+.parrafo-productos{
+font-size: 18px;
+font-family: 'Montserrat', sans-serif;
+}
+
+	/*BOTONES DE CATEGORIAS*/
+	.botones-productos{
+ 	background-color: #f7ebf5;
+	width: 200px;
+	height: 60px;
+	margin-left:120px;
+	margin-top:20px;
+	margin-bottom:60px;
+	border-radius: 50px;
+	border:2px solid #ffb0ab;
+	color:black;
+}
+
+	.botones-productos:hover{
+ 	background-color: #fc867e;
+	width: 202px;
+	height: 62px;
+	margin-left:120px;
+	margin-top:20px;
+	margin-bottom:60px;
+	border-radius: 50px;
+	border:2px solid #fc867e;
+	color:white;
+}
+
+	
+	/*PRODUCTOS*/
+	.imagenessc3-inicio {
+	display:flex;
+	gap:40px;
+	margin-left: 55px;
+		
+	}
+
+	.fotosc3-inicio{
+	width: 200px;
+	height: 300px;
+	border:2px solid #f5b5b0;
+	margin-left:55px;
+	margin-right: 20px;
+	}
+
+	.textosc3-inicio{
+	font-family: "Bodoni Moda", serif;
+	margin-left:30px;
+	text-align: center;
+	}
+
+	.textossc3-inicio{
+	font-family: 'Montserrat', sans-serif;
+	text-align: center;
+	margin-left: 30px;
+	}
+
+		/*BOTON AGREGAR AL CARRITO*/
+		input[type="checkbox"]{
+		display:none;
+	}
+
+		.boton2{
+		font-family: "Trebuchet MS", serif;
+		display: inline-block;
+		font-size: 16px;
+		padding: 10px 20px;
+		margin-bottom: 100px;
+		margin-top: 5px;
+		margin-left: 55px;
+		background-color:  #f7ebf5;
+		border: 2px solid #ffb0ab;
+		cursor:pointer;
+		color:#ff7e75;
+	}
+
+		input:checked + .boton2{
+		background-color: #ffb0ab;
+		color:white;
+	}
+
+	/*SECCION DE ENVIOS*/
+
+	.articulo{
+		display: flex;
+		align-items: center;
+		width: 95%;
+		padding: 30px;
+		background-color:#ffe7e6;
+	}
+
+	.simbolo{
+		width: 150px;
+		height: auto;
+		margin-left: 40px;
+	}
+
+	.texto-envios{
+		margin-left: 80px;
+	}
+
+	.texto-envios h2{
+		margin-bottom: 10px;
+		font-size: 25px;
+	}
+
+	.texto-envios p{
+		margin-top: 8px;
+		font-size: 16px;
+		font-family:'Montserrat', sans serif;
+	} 
+
+		/*BOTON DE SUSCRIPCION*/
+		.boton3{
+		margin-left: 150px;
+		background-color: #ff867d;
+		color:white;
+		border:none;
+		padding:15px 35px;
+		border-radius: 3px;
+		}
+
+		.boton3:hover{
+		margin-left: 150px;
+		background-color: #ffaea8;
+		color:white;
+		border:none;
+		padding:16px 36px;
+		border-radius: 3px;
+		}
+
+	/*PAGINA NOSOTROS*/
+
+	/*HISTORIA*/
+	.historia{
+	font-family: "Bodoni Moda", serif;
+	margin-left:120px;
+	margin-top:0;
+	padding-top: 80px;
+	font-size: 45px;
+	}
+
+	.nosotros1{
+	width:540px;
+	height:560px;
+	position:absolute;
+	top:186px;
+	margin-left:800px;
+	}
+
+	.texto-historia{
+	font-family: 'Montserrat',sans-serif;
+	font-size:18px;
+	margin-top:40px;
+	margin-left:120px;
+	color:black;
+	padding-bottom: 40px;
+	}
+
+	/*VALORES*/
+	.seccion5{
+	background-color:#f5ece4;
+	}
+
+	.his{
+	padding-top: 40px;
+	padding-bottom: 10px;
+
+	}
+
+	.linea1-seccion{
+	color: red;
+	padding-left: 10px;
+	}
+
+	.imagen-historia{
+	display:flex;
+	gap:40px;
+	margin-left: 40px;
+	}
+
+	.foto-historia{
+	width: 200px;
+	height: 200px;
+	border-radius:100px;
+	border:4px solid #dd8d94;
+	margin-left:55px;
+	margin-right: 10px;
+	}
+
+	.foto-historia:hover{
+	width: 210px;
+	height: 210px;
+	border-radius:110px;
+	border:4px solid #dd8d94;
+	transition: 1s;	
+	}
+
+
+	.texto1-historia{
+	font-family: "Bodoni Moda", serif;
+	text-align: center;
+	margin-left: 30px;
+	}
+
+	.textos-historia{
+	font-family: 'Montserrat',sans-serif;
+	text-align: center;
+	margin-left: 30px;
+	padding-bottom: 50px;
+	}
+
+
+	/*COMPROMISO*/
+	.compromiso{
+	font-family: 'Montserrat',sans-serif;
+	color: black;
+	margin-bottom: 60px;
+	}
+
+	.lema{
+	background-color:#f5d9d7;
+	font-family: "Cormorant Garamond",serif;
+	font-size: 19px;
+	margin-left: 190px;
+	margin-right: 190px;
+	padding-top: 60px;
+	padding-bottom: 60px;
+	margin-bottom: 100px;
+	border-radius: 15px;
+	}
+
+	/*SUSCRIPCION RAPIDA*/
+
+	.suscripcion{
+	text-align: center;
+	background-color:#f5d9d7;
+	padding: 40px;
+	}
+
+	.subtitulo2{
+	font-family: "Cormorant Garamond",serif;
+	font-size: 20px;
+	margin-left: 10px;
+	text-align: center;
+	}
+
+	.frase1{
+	font-family: 'Montserrat',sans-serif;
+	margin-bottom: 30px;
+	}
+
+	.formulario
+	.form-suscripcion{
+	display: flex;
+	justify-content:center;
+	gap:10px;
+	margin-top:20px;
+	}
+
+	.form-suscripcion input{
+	width: 350px;
+	padding: 12px;
+	border:1px solid white;
+	}
+
+	.form-suscripcion button{
+	width: 120px;
+	height: 40px;
+	border: none;
+	background-color:#fc867e;
+	color:white;
+	}
+
+	.form-suscripcion button:hover{
+	width: 130px;
+	height: 45px;
+	border: none;
+	background-color:#ffa9a3;
+	color:white;	
+	}
+
+	/*PAGINA DE SUSCRIPCION*/
+
+	/*BIENVENIDA*/
+	.suscripcion-principal{
+	background-color:#f1e7de;
+	text-align:center;
+	padding:70px 20px;
+	}
+
+	.suscripcion-principal h1{
+	font-family:"Bodoni Moda",serif;
+	font-size:45px;
+	margin-top:10px;
+	}
+
+	.texto-suscripcion{
+	font-family:'Montserrat',sans-serif;
+	font-size:18px;
+	margin-top:20px;
+	}
+
+	/*BENEFICIOS*/
+	.beneficios{
+	background-color:#f7ebf5;
+	padding:60px 40px;
+	}
+
+	.titulo-beneficios{
+	text-align:center;
+	margin-bottom:40px;
+	font-size:38px;
+	}
+
+	.cards-beneficios{
+	display:flex;
+	justify-content:center;
+	gap:30px;
+	}
+
+	.card-beneficio{
+	width:250px;
+	background-color:white;
+	padding:25px;
+	border-radius:15px;
+	border:2px solid #f5b5b0;
+	text-align:center;
+	}
+
+	.card-beneficio h3{
+	color:#fc867e;
+	margin-bottom:15px;
+	}
+
+	.card-beneficio p{
+	font-family:'Montserrat',sans-serif;
+	}
+
+	/*PLANES*/
+	.planes{
+	background-color:#f5ece4;
+	padding:60px 20px;
+	text-align:center;
+	}
+
+	.planes h2{
+	font-size:40px;
+	margin-bottom:40px;
+	}
+
+	.contenedor-planes{
+	display:flex;
+	justify-content:center;
+	gap:35px;
+	}
+
+	.plan{
+	width:260px;
+	background-color:white;
+	border:2px solid #f5b5b0;
+	border-radius:20px;
+	padding:30px;
+	}
+
+	.plan h3{
+	color:#fc867e;
+	font-size:28px;
+	}
+
+	.plan h1{
+	font-size:42px;
+	margin:20px 0;
+	}
+
+	.plan p{
+	font-family:'Montserrat',sans-serif;
+	margin:12px 0;
+	}
+
+	/*MENSAJE FINAL*/
+	.mensaje-final{
+	text-align:center;
+	padding:70px 20px;
+	background-color:#f7ebf5;
+	}
+
+	.mensaje-final h2{
+	font-size:40px;
+	color:#fc867e;
+	margin-bottom:20px;
+	}
+
+	.mensaje-final p{
+	text-align: center;
+	font-family:'Montserrat',sans-serif;
+	font-size:18px;
+	margin-bottom:35px;
+	}
+
+		/*BOTON VOLVER AL INICIO*/
+		.boton4{
+		margin-left: 50px;
+		margin-top: 20px;
+		background-color: #ff867d;
+		color:white;
+		border:none;
+		padding:15px 35px;
+		border-radius: 3px;
+		}
+
+		.boton4:hover{
+		margin-left: 50px;
+		background-color: #ffaea8;
+		color:white;
+		border:none;
+		padding:16px 36px;
+		border-radius: 3px;
+		}
+
+
+	/*PIE DE PAGINA*/
+
+	footer{
+	background-color:#fc867e;
+	color:white;
+	padding: 10px 20px;
+	margin-top: 0;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-family: 'Montserrat',sans-serif;
+	}
+
+	.textofooter p{
+	margin:5px;
+	}
+
+	/*REDES SOCIALES*/
+	.redes{
+	display:flex;
+	gap:10px;
+	}
+
+	.iconosocial{
+	width:40px;
+	height:40px;
+	}
+
+	.iconosocial:hover{
+	width:45px;
+	height:45px;
+	}
+	
